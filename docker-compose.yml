@@ -1,0 +1,15 @@
+# Local development database. Start with: docker compose up -d
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: longtrails
+      POSTGRES_USER: longtrails
+      POSTGRES_PASSWORD: longtrails
+    ports:
+      - "5432:5432"
+    volumes:
+      - db-data:/var/lib/postgresql/data
+
+volumes:
+  db-data:
