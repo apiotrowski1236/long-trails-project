@@ -21,6 +21,12 @@ cd backend && ./mvnw verify
 cd frontend && npm run test:unit -- --run
 ```
 
+## Sources
+
+Sources consulted for trail reference data, added as each is first used.
+
+_None yet._
+
 ## Layout
 
 - `backend/` Spring Boot API (Java 21, PostgreSQL, Flyway)

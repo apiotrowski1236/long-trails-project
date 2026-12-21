@@ -37,6 +37,8 @@ Frontend (run from `frontend/`, Node 26 via `nvm use`):
 
 - Everything a hiker adds is "something at mile N on date D". Positions are stored as a trail mile, not raw coordinates.
 - Trail data is keyed by trail id (`pct`). Never hard-code PCT specifics in logic.
+- Reference data covers the desert section only for now: Campo to Kennedy Meadows South (California sections A to G).
+- Every source consulted for trail data is listed under `## Sources` in `README.md`.
 - Schema changes go through Flyway migrations in `backend/src/main/resources/db/migration`; Hibernate runs in `validate` mode.
 - REST endpoints live under `/api`. Request and response bodies are Java records, never JPA entities.
 - Vue components use `<script setup lang="ts">`. Shared state goes in Pinia stores; reusable behaviour goes in composables under `frontend/src/composables`.
